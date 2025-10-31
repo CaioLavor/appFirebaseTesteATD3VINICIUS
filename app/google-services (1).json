@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460811941463",
+    "project_id": "appfirebasetesteatd3",
+    "storage_bucket": "appfirebasetesteatd3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460811941463:android:1435a1733f8cf3a837d512",
+        "android_client_info": {
+          "package_name": "br.unimes.appfirebasetesteatd3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVpqhiC1iC4s4JIyh0vEjpNZw2xiHu_ok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
